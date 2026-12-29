@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Generate Text Report of Image Files Inside a ZIP Using C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

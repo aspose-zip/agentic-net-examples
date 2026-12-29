@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Extract Password Protected ZIP Archive With UTF8 Encoding In C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Extract a Single File From Password Protected ALZ Archive To Memory Stream In C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

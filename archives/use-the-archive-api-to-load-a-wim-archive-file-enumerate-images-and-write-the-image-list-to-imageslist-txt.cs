@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: List Images in a WIM Archive and Save to Text File in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

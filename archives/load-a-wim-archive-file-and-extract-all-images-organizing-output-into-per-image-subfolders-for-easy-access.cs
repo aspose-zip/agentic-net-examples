@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Extract All Images From a WIM Archive to Separate Folders in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

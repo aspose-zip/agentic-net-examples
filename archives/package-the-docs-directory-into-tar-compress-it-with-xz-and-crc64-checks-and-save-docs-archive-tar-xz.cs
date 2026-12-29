@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Create Tar.Xz Archive With CRC64 From Directory In C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

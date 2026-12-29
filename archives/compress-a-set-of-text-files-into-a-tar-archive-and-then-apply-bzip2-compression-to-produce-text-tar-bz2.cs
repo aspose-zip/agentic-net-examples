@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Create BZIP2 Compressed TAR Archive from Multiple Text Files in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Extract Encrypted ZIP and Recompress with Bzip2 in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

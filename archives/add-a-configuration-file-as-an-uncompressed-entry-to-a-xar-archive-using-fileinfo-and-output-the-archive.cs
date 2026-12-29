@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Add Uncompressed Config File to XAR Archive Using C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

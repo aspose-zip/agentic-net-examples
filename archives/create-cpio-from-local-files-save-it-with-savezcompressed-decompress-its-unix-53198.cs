@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Create a Z‑Compressed CPIO Archive from a Folder in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

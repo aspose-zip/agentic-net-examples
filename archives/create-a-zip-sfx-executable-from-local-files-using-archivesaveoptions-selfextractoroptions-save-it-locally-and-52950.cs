@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Create Self‑Extracting Zip Executable Using Aspose.Zip With Auto‑Extract Switches In C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

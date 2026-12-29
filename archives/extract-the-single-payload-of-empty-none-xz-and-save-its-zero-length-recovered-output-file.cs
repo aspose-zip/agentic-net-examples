@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Extract Single Payload From XZ Archive To File In C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

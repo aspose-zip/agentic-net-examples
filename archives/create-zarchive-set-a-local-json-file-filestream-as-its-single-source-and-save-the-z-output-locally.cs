@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Create ZArchive From JSON FileStream And Save .Z In C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

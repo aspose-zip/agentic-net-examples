@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Create Self‑Extracting EXE with All Images from a WIM Archive in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

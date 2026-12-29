@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Create 7z Archive from Folder with FileInfo Preserving Timestamps in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

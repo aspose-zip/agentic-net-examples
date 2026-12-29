@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Create TAR Archive and Compress with LZ4 Including Content Size in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

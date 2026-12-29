@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Extract Third Volume Of Multi‑Volume ARJ Archive To Folder In C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Create ZIP Archives With BZIP2, LZMA, and PPMd Compression In C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

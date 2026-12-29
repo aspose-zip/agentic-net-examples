@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Extract ARJ Archive To Folder In C# With Aspose.Zip (Aspose.ZIP for .NET)
 using System;
 using System.IO;

@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Create ZIP Archive with Enhanced Deflate Compression for Large Videos in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

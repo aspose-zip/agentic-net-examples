@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Compress and Extract a File Using LZ4 with Block Checksums in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

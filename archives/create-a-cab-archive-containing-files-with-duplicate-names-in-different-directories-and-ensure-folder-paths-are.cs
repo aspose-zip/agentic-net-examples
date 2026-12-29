@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Create CAB Archive with Duplicate Filenames in Different Folders Using C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

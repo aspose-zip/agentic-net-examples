@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: How To Set BZIP2 Block Size To 3 When Creating A .bz2 Archive In C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Create ZIP Archive in Memory Stream and Save to File in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

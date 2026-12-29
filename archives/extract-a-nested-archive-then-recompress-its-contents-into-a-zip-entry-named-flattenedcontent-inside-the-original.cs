@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Extract Nested ZIP and Recompress Contents into FlattenedContent Entry in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

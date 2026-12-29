@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Extract Encrypted ZIP From Non‑Seekable Stream With Password In C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

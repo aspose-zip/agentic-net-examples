@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Extract Tar.bz2 Archive and Preserve File Modification Times in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

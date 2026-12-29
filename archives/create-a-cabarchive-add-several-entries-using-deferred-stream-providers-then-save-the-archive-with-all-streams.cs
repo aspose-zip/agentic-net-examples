@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Create Cab Archive Using Deferred Stream Providers in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

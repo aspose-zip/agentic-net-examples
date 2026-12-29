@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Extract TAR Archive With GNU Headers To Directory Using Aspose.Zip C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;
