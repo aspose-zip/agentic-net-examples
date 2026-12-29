@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Compress a JSON File to GZIP and Save to Temporary Folder in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

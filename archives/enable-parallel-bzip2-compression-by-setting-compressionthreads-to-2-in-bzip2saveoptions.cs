@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: How to Enable Parallel BZIP2 Compression with Two Threads in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

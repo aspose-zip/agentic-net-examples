@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Batch Extract Images From Multiple ZIP Files Using Separate Buffers in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

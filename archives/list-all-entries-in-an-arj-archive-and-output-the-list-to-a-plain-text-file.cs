@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: List All Files in an ARJ Archive to Text File in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

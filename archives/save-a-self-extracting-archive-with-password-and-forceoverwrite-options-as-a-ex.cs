@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Create Self‑Extracting EXE Archive From Folder Using Aspose.Zip C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

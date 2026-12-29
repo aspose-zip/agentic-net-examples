@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Flatten Nested ZIP Files and Export Removed Entry List to CSV in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

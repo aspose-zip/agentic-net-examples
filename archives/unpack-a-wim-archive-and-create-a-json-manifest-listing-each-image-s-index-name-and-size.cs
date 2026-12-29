@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Extract Images from WIM Archive and Generate JSON Manifest in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

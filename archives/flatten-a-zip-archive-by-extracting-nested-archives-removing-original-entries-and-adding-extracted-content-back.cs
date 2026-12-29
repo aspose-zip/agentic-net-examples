@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Flatten Nested ZIP Archive by Extracting and Repacking Files in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Identify and Report Nested Archives Inside a ZIP Using C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

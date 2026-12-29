@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Compress Document and Barcode Image Into a ZIP File Using C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

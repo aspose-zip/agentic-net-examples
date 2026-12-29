@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Remove Non‑Archive Files From ZIP While Keeping Nested Archives In C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

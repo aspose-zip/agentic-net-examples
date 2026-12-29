@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Create ZIP Archive from Multiple Folders and Save to Output Directory in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

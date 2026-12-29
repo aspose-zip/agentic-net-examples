@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Create TAR.XZ Archive With SHA-256 Checksum From Nested Folder In C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

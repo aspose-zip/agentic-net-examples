@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Extract TAR Archive with POSIX PAX Headers to Directory in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

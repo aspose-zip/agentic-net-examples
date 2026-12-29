@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Create Apple XAR Archive With CRC32 And No Compression In C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

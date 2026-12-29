@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Compress and Verify Large Video File with LZ4 Archive in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

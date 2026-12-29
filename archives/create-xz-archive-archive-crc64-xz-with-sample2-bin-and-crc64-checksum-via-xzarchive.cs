@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Create XZ Archive With CRC64 Checksum Using Aspose.Zip In C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

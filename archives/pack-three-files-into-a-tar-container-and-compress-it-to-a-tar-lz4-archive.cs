@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Create a .tar.lz4 Archive from Multiple Files in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

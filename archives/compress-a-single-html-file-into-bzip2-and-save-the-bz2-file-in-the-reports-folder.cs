@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Compress an HTML File to BZIP2 and Save in Reports Folder Using C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

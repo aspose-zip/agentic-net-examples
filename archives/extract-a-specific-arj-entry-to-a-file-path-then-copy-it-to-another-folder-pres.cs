@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Extract Specific ARJ Entry to File and Copy to Another Folder in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

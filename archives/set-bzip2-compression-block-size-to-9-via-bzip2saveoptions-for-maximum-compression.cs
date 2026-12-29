@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: How To Set Bzip2 Block Size To 9 For Maximum Compression In C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

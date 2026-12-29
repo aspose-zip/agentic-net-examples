@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Compress a MP4 video to BZIP2 archive using C# Aspose.Zip (Aspose.ZIP for .NET)
 using System;
 using System.IO;

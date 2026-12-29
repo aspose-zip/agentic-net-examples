@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Add a File to an Existing Zip Archive Using Aspose.Zip in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

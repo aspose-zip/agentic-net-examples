@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Create an Empty SHAR Archive with Aspose.Zip in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

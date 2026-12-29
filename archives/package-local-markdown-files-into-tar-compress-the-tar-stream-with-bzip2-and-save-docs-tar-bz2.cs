@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Create a BZIP2 Compressed TAR of Markdown Files in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

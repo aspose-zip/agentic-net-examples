@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Extract a Specific File from a 7z Archive Using Aspose.Zip in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

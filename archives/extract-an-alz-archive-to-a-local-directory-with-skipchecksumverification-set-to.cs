@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Extract ALZ Archive to Folder in C# Using Aspose.Zip (Aspose.ZIP for .NET)
 using System;
 using System.IO;

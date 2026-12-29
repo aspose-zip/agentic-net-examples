@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Detect Nested Archives In Zip And Generate Size Report In C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

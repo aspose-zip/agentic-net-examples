@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Decompress LZIP Wrapper and Extract CPIO Archive to Folder in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

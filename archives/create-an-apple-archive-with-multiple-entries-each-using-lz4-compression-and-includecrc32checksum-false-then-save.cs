@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Create XAR Archive With Multiple Files Using Different Compression In C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

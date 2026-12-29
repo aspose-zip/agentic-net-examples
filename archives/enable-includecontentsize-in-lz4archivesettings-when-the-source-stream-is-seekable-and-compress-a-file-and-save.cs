@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Compress a File to LZ4 with IncludeContentSize in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

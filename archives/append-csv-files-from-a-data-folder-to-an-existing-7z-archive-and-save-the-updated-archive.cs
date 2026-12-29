@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Append CSV Files to Existing 7z Archive in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

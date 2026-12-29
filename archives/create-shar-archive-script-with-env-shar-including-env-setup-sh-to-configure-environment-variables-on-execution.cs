@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Generate SHAR Archive Including env_setup.sh Using C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

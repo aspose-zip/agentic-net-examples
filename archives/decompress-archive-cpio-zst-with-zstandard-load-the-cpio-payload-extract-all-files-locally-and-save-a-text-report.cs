@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Decompress Zstandard CPIO Archive and Generate Extraction Report in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

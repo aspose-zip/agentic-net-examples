@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: How To Decompress A BZ2 File To A Stream In C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Create CPIO Archive of CSV Files in C# for Unix Distribution (Aspose.ZIP for .NET)
 using System;
 using System.IO;

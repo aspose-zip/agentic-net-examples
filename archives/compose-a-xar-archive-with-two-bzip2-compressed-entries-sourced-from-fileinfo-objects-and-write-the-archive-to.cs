@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Create XAR Archive With Bzip2 Compression From Files In C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

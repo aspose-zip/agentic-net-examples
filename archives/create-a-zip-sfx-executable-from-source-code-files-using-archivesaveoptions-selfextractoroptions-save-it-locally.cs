@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Create Self-Extracting ZIP Of C# Source Files With Auto Extract Switches In C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;
