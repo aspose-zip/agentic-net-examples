@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Create ZIP Archive of Multiple XML Files Without Parallel Compression in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

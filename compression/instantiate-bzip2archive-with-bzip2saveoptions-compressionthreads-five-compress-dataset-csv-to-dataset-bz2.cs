@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Compress CSV to BZ2 With 5 Threads Using Aspose.Zip In C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Create Lzip Archive From Tar File Using C# Aspose.Zip (Aspose.ZIP for .NET)
 using System;
 using System.IO;

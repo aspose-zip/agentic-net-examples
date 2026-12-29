@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Create Parallel Bzip2 TAR Archive of MP4 Videos in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

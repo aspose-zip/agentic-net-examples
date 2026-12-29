@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Create 7z Archive With LZMA2 Using 3 Threads In C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

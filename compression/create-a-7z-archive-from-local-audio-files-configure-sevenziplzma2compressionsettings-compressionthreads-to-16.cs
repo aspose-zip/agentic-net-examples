@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Create 7z Archive of Audio Files with 16-Thread LZMA2 Compression in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

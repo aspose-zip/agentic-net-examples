@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Compress Large TIFF to BZ2 Using Seven Threads in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

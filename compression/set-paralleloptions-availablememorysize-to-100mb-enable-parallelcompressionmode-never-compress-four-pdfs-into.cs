@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Compress Multiple PDFs Into ZIP With 100MB Memory Limit In C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

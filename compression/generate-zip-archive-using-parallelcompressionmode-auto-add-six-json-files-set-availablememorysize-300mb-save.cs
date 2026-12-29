@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Create ZIP with Automatic Parallel Compression and Memory Limit in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

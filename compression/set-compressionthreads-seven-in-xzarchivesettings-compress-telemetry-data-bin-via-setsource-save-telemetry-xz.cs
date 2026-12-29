@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Compress Binary File to XZ with Seven Threads Using Aspose.Zip C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

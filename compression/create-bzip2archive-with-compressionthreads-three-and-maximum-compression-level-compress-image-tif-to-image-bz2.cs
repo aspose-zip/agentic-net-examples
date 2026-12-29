@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Compress TIFF Image to BZ2 Using Aspose.Zip Bzip2Archive in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

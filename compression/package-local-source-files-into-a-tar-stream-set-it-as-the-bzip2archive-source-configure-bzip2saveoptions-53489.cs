@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Compress Multiple Files Into a Bzip2 Tar Archive With Multithreading in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

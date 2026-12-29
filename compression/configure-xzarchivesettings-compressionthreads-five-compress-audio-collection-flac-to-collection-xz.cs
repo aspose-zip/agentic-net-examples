@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Compress FLAC to XZ With Multi‑Threaded Settings In C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

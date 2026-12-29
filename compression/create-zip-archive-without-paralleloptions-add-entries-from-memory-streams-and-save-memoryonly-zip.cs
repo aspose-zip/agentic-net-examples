@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Create ZIP Archive From Memory Streams In C# Without Parallel Options (Aspose.ZIP for .NET)
 using System;
 using System.IO;
