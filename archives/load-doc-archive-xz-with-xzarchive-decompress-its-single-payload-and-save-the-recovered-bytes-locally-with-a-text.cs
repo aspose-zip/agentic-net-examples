@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Extract Single File From XZ Archive And Log Byte Count In C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

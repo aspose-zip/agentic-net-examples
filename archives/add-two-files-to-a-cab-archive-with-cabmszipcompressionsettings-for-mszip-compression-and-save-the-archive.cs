@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Create CAB Archive with MSZip Compression and Add Multiple Files in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

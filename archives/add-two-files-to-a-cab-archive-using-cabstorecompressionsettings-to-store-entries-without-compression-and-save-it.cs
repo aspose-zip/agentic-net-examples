@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Create CAB Archive With Uncompressed Files Using Aspose.Zip In C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Compress Multiple CSV Files Into TAR.XZ Archive Using Aspose.Zip for .NET (Aspose.ZIP for .NET)
 using System;
 using System.IO;

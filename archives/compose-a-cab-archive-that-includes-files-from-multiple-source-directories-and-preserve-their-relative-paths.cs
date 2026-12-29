@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Create CAB Archive from Multiple Directories Preserving Relative Paths in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

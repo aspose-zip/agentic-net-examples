@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Compress A TAR Archive With Zstandard To ZST In C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

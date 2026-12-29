@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: List .txt Files In a ZIP Archive and Export to JSON in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

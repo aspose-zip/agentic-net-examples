@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Create a Tar.bz2 Archive from an Image Folder in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

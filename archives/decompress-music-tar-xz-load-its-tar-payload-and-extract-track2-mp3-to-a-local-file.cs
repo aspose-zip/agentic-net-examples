@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Extract Specific MP3 From TAR.XZ Archive Using Aspose.Zip In C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

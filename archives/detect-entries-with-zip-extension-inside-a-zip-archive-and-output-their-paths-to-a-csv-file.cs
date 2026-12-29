@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Find Nested Zip Files in Archive and Export Paths to CSV in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Create ZIP Archive from Directory Recursively Preserving NTFS Attributes in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

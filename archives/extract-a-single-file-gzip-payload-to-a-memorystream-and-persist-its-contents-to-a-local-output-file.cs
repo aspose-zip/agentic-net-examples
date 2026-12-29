@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Extract GZIP File to MemoryStream and Save as Local File in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

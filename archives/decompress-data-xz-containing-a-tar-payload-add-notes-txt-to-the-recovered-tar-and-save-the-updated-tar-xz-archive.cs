@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Create a Tar.Xz Archive and Add a File Using C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Create SHAR Archive With Embedded EXE And README Using C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

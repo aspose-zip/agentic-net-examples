@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Extract CAB Archive to Folder and Create CSV File List in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

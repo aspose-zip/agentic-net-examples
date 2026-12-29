@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Compress Video MP4 to XZ Archive with SHA256 Checksum in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

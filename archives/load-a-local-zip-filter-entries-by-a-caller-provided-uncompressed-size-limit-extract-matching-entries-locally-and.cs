@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Extract ZIP Files Smaller Than Specified Size and Log Rejected Entries in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

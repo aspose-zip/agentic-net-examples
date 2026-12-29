@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Extract Files From a .Tar.Lz Archive To Disk In C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

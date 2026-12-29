@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Extract Tar.Bz2 Archive Preserving Original Directory Structure In C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

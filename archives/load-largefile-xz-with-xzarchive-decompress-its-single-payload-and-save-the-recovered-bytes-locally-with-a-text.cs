@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Decompress XZ Archive and Generate Byte Count Report in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Compress a CPIO Archive with Zstandard in C# using Aspose.Zip (Aspose.ZIP for .NET)
 using System;
 using System.IO;

@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Open Specific Volume of Multi‑Volume ARJ Archive and List Files in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;
