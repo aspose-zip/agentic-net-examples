@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Cancel ZIP Extraction After Timeout and Log Extracted Files in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

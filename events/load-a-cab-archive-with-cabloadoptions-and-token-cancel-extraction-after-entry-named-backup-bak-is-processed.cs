@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Extract CAB Archive in C# and Cancel After Specific File (Aspose.ZIP for .NET)
 using System;
 using System.IO;

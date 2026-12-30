@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Extract RAR Archive in C# and Cancel After Config.ini (Aspose.ZIP for .NET)
 using System;
 using System.IO;

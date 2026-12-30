@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Monitor Entry Compression With Aspose.Zip EntryCompressed Event In C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

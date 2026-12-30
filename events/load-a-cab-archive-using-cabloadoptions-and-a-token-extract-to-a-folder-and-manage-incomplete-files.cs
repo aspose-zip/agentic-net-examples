@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Load CAB Archive With Cancellation Token And Clean Up Incomplete Files In C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

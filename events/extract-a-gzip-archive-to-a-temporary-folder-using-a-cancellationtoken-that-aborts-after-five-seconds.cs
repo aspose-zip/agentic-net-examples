@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Extract GZIP Archive To Temporary Folder With 5‑Second Cancellation In C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

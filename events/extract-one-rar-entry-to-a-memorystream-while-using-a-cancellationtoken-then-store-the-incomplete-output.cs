@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Extract First RAR Entry to MemoryStream With Cancellation Token In C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

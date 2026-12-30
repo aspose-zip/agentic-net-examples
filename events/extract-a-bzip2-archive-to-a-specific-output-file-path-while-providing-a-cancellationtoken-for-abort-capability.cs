@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Extract BZIP2 Archive to File with Cancellation Token in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;
