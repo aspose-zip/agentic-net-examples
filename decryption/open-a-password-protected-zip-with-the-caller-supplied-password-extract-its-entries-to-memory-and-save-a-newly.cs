@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Open Encrypted ZIP With Password And Create Unencrypted ZIP In C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

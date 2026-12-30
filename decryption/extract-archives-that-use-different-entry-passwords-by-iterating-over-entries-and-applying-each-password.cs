@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Extract Zip Archive Entries with Individual Passwords in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

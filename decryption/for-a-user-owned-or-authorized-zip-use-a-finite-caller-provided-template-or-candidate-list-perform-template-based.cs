@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Guess Passwords for Multi‑Volume Encrypted ZIP and Extract with C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

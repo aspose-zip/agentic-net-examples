@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Attempt Multiple Passwords on ZIP Entries and Extract with Summary in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

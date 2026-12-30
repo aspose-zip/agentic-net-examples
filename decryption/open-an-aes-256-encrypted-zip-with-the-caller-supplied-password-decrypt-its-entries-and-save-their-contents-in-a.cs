@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Decrypt AES256 Encrypted ZIP and Re‑Save as Unencrypted ZIP in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;
