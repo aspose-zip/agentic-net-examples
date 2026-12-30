@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Create ZIP From Folder Without Overwriting Existing File In C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;
