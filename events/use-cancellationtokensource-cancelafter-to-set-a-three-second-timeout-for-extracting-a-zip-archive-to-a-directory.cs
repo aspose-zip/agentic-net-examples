@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Extract ZIP Archive With 3 Second Timeout Using CancellationToken In C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

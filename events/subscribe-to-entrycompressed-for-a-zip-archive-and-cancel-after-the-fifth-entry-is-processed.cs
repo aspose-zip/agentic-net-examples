@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Cancel Zip Archive Compression After Fifth Entry with Aspose.Zip C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

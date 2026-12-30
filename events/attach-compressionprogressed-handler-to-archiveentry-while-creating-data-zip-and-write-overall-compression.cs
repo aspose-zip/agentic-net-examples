@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Track Zip Entry Compression Progress and Save Percentage to JSON in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

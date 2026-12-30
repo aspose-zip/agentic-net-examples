@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Extract CAB Archive with 6 Second Timeout Using CancellationToken in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;
