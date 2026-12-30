@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Read Archive Comment From Parallel Compressed ZIP And Save To Text In C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;
