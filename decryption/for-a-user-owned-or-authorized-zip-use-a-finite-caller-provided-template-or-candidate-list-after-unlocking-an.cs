@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Extract Encrypted ZIP and Save Total Uncompressed Size in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;
