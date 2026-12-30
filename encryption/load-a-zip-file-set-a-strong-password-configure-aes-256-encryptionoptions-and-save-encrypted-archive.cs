@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Encrypt A Zip Archive With AES‑256 Password Protection In C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

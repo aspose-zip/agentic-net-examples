@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Create Mixed AES128 and AES192 Encrypted ZIP in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

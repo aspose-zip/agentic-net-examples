@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Create Password Protected ZIP With Traditional Encryption And Nested Folders In C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

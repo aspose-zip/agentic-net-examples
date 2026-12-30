@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Re‑encrypt Existing ZIP File with AES‑256 Password in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

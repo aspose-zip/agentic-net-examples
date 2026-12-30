@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Create AES 128 192 256 Encrypted ZIP Files for Images in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;
