@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Extract ZIP Files and Create a Gzipped TAR with In‑Memory File in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

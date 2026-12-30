@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Transfer ZIP Entries to 7z Archive and Add In-Memory File in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

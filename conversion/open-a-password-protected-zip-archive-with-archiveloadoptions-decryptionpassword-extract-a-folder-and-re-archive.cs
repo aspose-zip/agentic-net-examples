@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Convert Password Protected ZIP Folder to 7z Archive in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Convert ZIP to 7z in C# Skipping Directory Entries (Aspose.ZIP for .NET)
 using System;
 using System.IO;

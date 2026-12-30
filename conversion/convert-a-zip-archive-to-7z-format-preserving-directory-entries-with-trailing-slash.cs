@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Convert Zip To 7z While Preserving Empty Folder Entries In C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;
