@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Create AES128 Encrypted ZIP Backup of a Directory Tree in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

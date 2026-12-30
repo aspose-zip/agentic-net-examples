@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Encrypt a Specific File Inside a ZIP Archive with AES256 in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Create AES192 Encrypted ZIP of a PDF in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

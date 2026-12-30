@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Batch Encrypt Multiple ZIP Files with AES‑256 Using a Common Password in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

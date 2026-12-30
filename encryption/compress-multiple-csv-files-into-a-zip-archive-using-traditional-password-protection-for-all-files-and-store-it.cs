@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Compress Multiple CSV Files into Password Protected ZIP in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

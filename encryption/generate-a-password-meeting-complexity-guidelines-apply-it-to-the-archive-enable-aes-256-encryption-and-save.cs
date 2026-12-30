@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Create AES‑256 Encrypted ZIP With Complex Password In C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

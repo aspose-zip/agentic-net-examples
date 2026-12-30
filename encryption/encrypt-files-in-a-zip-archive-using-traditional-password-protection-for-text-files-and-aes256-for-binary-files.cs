@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Encrypt Text With Password And Binary With AES256 In C# Zip (Aspose.ZIP for .NET)
 using System;
 using System.IO;

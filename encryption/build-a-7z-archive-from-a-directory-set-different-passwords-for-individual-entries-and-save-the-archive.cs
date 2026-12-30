@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Build 7z Archive from Folder and Assign Different Passwords per File in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;
