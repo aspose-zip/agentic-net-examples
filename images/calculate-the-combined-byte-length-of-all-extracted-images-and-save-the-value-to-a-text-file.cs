@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Calculate Total Size Of Extracted Images From Zip In C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

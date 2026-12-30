@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Batch Extract Images from DOCX Files and Create ZIP Archives in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

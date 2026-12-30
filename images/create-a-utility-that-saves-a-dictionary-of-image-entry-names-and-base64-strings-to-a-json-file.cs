@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Save Image Base64 Dictionary To JSON File In C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;
