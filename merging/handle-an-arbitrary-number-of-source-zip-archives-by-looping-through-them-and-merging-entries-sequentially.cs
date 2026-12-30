@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Merge Multiple ZIP Archives Sequentially In C# With Aspose (Aspose.ZIP for .NET)
 using System;
 using System.IO;
