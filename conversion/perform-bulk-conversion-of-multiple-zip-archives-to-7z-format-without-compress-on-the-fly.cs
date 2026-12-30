@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Convert Multiple ZIP Files To 7Z Archives In C# Without Recompressing (Aspose.ZIP for .NET)
 using System;
 using System.IO;

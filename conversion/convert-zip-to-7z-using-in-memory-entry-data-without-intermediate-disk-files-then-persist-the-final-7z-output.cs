@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Convert ZIP to 7z In Memory Without Temporary Files in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

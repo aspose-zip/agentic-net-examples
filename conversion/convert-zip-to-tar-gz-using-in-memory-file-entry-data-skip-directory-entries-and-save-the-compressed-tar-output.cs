@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Convert ZIP Archive To Gzipped TAR In C# Using Memory Streams (Aspose.ZIP for .NET)
 using System;
 using System.IO;

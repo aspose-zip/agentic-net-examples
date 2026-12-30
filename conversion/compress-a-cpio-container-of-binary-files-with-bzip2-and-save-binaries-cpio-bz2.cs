@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Compress Binary Files into a BZIP2 CPIO Archive in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

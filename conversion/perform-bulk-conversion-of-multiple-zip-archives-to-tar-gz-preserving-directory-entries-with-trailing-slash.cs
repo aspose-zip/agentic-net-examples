@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Bulk Convert ZIP Files to TAR.GZ Preserving Directory Entries in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

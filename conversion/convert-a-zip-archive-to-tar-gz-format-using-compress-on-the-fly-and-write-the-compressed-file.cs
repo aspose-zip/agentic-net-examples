@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Convert Zip Archive To Tar.Gz On The Fly In C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

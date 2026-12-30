@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Convert ZIP Archive To 7z In Memory Using C# Aspose.Zip (Aspose.ZIP for .NET)
 using System;
 using System.IO;

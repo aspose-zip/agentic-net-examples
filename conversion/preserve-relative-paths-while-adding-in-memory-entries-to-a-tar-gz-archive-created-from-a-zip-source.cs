@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Create Tar.Gz From Zip While Preserving Paths And Adding In‑Memory Files In C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

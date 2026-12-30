@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Convert ZIP Archive To 7Z Format Without Recompressing In C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

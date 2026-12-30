@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Extract RAR to Temporary Folder and Convert to 7z in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

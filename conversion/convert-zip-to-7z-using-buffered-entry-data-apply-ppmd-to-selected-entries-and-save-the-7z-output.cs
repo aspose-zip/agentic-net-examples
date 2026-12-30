@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Convert ZIP Archive to 7z With PPMd Compression for Text Files in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

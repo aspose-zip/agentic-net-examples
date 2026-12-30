@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Convert Nested ZIP Archive to Tar Gz Skipping Empty Directories in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

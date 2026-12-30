@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Convert XZ Archive to GZIP File in C# with Aspose.Zip (Aspose.ZIP for .NET)
 using System;
 using System.IO;

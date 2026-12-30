@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Convert ZIP Archive With Nested Folders To 7z Skipping Empty Directories In C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

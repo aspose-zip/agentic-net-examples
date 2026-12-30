@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Extract Specific Folder from 7z Stream and Save as Zip in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;
