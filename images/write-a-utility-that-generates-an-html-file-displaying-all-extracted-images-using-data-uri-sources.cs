@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Generate HTML Gallery of Images from ZIP Using Data URIs in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

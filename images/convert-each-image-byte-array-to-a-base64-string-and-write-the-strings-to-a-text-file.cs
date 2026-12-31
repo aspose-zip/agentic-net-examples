@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Convert Multiple Images to Base64 Strings and Save to Text File in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;
