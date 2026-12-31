@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Create Split ZIP Archive of Audio Files with 110 KiB Parts in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

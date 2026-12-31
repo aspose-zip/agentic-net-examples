@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Extract Password-Protected Multi-Volume 7z Archive to Secure Folder in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

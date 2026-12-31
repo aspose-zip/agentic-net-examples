@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Extract Split Zip Archive With Separate Volume Paths In C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

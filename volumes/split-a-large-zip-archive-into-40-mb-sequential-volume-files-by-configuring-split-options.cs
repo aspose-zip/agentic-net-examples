@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Split a Large ZIP Archive into 40 MB Volumes Using C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Split Large 7z Archive into 30 MB Parts Using Aspose.Zip for .NET (Aspose.ZIP for .NET)
 using System;
 using System.IO;

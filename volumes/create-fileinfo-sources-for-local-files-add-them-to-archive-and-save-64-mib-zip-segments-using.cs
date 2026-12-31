@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Create Multi-Volume ZIP of Local Files with 64 MiB Segments in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

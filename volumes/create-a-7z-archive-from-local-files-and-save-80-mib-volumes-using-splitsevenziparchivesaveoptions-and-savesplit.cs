@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Create Multi‑Volume 7z Archive With 80 MiB Splits In C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;
