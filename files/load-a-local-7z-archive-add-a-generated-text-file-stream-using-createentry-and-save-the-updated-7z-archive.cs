@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Add In-Memory Text File To Existing 7z Archive In C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

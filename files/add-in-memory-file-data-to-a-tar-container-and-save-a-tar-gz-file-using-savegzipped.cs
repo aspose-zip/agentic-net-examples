@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Create In‑Memory TAR.GZ Archive With Aspose.Zip In C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

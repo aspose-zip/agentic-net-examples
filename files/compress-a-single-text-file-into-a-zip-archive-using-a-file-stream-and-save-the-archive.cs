@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Compress a Single Text File into a ZIP Archive Using File Streams in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

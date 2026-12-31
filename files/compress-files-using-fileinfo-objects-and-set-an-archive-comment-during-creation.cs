@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Compress Multiple Files Into a ZIP Archive Using FileInfo in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

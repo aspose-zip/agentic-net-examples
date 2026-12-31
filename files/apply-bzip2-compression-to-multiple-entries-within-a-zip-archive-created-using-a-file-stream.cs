@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Create ZIP Archive With BZip2 Compression For Multiple Files In C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

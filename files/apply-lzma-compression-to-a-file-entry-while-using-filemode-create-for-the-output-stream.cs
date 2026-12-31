@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Create LZMA Compressed ZIP File with FileMode Create in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;
