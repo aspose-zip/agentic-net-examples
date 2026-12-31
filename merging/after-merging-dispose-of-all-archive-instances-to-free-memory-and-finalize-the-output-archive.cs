@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Merge Multiple ZIP Files Into One Archive And Release Resources In C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

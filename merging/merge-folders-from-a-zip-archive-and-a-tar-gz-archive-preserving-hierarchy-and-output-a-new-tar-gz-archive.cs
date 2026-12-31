@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Merge ZIP and TAR.GZ Archives Into a Single TAR.GZ in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

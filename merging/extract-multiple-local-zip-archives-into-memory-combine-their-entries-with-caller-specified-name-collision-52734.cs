@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Combine Multiple ZIP Files Into a Single TAR.GZ With Collision Handling In C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

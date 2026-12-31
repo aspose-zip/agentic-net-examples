@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Merge Multiple Zip Archives In‑Memory While Preserving Folder Structure In C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

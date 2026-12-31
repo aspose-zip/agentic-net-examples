@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Merge Selected Folders from Multiple ZIP Files into One ZIP in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

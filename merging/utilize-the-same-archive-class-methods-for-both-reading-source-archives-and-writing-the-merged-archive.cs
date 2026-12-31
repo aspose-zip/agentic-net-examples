@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Merge Two ZIP Files Into One Archive Using Aspose.Zip In C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;
