@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Split HTML Files Into 120KB ZIP Segments With Aspose.Zip In C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

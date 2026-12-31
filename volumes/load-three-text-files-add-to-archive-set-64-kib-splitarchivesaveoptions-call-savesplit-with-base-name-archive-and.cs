@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Create a Split ZIP Archive of Multiple Text Files in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

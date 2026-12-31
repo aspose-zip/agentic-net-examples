@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Extract Encrypted Multi‑Volume ZIP Archive In C# With Aspose.Zip (Aspose.ZIP for .NET)
 using System;
 using System.IO;

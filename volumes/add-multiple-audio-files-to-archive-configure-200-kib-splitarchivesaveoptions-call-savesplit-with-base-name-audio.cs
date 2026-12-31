@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Create Split ZIP of Multiple Audio Files with 200 KiB Volumes in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Split Large Font Files into Multiple ZIP Segments in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

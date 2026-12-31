@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Create Split ZIP of JSON Config Files with 64KB Segments in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

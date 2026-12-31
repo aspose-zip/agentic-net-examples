@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Create Split 64 MiB 7z Archive from Local Files in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

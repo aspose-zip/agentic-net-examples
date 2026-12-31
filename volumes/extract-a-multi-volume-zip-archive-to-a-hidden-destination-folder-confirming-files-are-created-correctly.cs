@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Extract Multi-Volume ZIP to Hidden Folder and Verify Files in C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;

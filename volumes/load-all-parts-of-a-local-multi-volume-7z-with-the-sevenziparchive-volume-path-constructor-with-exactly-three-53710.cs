@@ -1,3 +1,4 @@
+// Verified with Aspose.Zip 26.12.0
 // HOW-TO: Load Multi‑Volume 7z Archive From Three Files And Extract In C# (Aspose.ZIP for .NET)
 using System;
 using System.IO;
